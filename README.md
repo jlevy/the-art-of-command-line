@@ -31,6 +31,25 @@ on [Quora](http://www.quora.com/What-are-some-time-saving-tips-that-every-Linux-
 but it has since moved to GitHub, where people more talented than the original author have made numerous improvements.
 [**Please submit a question**](https://airtable.com/shrzMhx00YiIVAWJg) if you have a question related to the command line. [**Please contribute**](/CONTRIBUTING.md) if you see an error or something that could be better!
 
+
+## Table of Contents
+
+- [Meta](#meta)
+- [Basics](#basics)
+- [Everyday use](#everyday-use)
+- [Processing files and data](#processing-files-and-data)
+- [System debugging](#system-debugging)
+- [One-liners](#one-liners)
+- [Obscure but useful](#obscure-but-useful)
+- [macOS only](#macos-only)
+- [Windows only](#windows-only)
+  - [Ways to obtain Unix tools under Windows](#ways-to-obtain-unix-tools-under-windows)
+  - [Useful Windows command-line tools](#useful-windows-command-line-tools)
+  - [Cygwin tips and tricks](#cygwin-tips-and-tricks)
+- [More resources](#more-resources)
+- [Disclaimer](#disclaimer)
+- [License](#license)
+
 ## Meta
 
 Scope:
